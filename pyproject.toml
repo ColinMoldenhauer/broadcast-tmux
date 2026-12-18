@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "broadcast-tmux"
+version = "0.1.0"
+description = "Broadcast a parameterized command across a tmux session, one pane per parameter combination."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Colin Moldenhauer", email = "colin.moldenhauer@posteo.de" },
+]
+dependencies = [
+    "libtmux",
+]
+
+[project.scripts]
+broadcast-tmux = "broadcast_to_tmux:main"
+
+[tool.setuptools]
+py-modules = ["broadcast_to_tmux"]
